@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel &amp; Plug | Home</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="home.css">
+  <script src="demo-data.js" defer></script>
+  <script src="shared.js" defer></script>
+  <script src="home.js" defer></script>
+</head>
+<body>
+  <header id="siteHeader"></header>
+  <main class="container">
+    <section class="hero" aria-label="Featured collections">
+      <div class="slide-content">
+        <div class="slide-text">
+          <h1 id="slideTitle">Explore our laptop collection</h1>
+          <a id="slideLink" class="primary-button" href="laptops.html"><span id="slideButtonText">Shop Laptops</span> <span aria-hidden="true">→</span></a>
+        </div>
+        <img id="slideImage" src="images/banners/laptops.svg" alt="Laptop with a red and navy screen">
+      </div>
+      <button type="button" class="slide-arrow previous" id="previousSlide" aria-label="Previous slide">‹</button>
+      <button type="button" class="slide-arrow next" id="nextSlide" aria-label="Next slide">›</button>
+      <div id="slideDots" class="slide-dots" aria-label="Choose a slide"></div>
+    </section>
+    <section class="best-sellers" aria-labelledby="bestSellersTitle">
+      <h2 id="bestSellersTitle">Best Sellers</h2>
+      <div id="bestSellers" class="product-grid"></div>
+    </section>
+  </main>
+  <footer id="siteFooter"></footer>
+</body>
+</html>
